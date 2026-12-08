@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#06070d" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('teja-portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          document.documentElement.dataset.theme = theme;
+          var schemeMeta = document.querySelector('meta[name="color-scheme"]');
+          if (schemeMeta) schemeMeta.content = theme;
+          var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+          if (themeColorMeta) themeColorMeta.content = theme === 'light' ? '#f6f7fb' : '#06070d';
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+    <title>Teja Thanusha | CSE (AI &amp; ML) Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of Teja Thanusha, a 3rd-year Computer Science Engineering student specializing in Artificial Intelligence &amp; Machine Learning at Aarupadai Veedu Institute of Technology (AVIT), Chennai."
+    />
+    <meta
+      name="keywords"
+      content="Teja Thanusha, Developer Portfolio, Computer Science Engineering, AI and Machine Learning, AVIT Chennai, React Developer, Software Internship"
+    />
+    <meta name="author" content="Teja Thanusha" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Teja Thanusha | CSE (AI &amp; ML) Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Computer Science Engineering (AI &amp; ML) student building intelligent web and AI applications. Seeking software development and AI/ML internships."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Teja Thanusha | CSE (AI &amp; ML) Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Building intelligent solutions through code and AI. 3rd-year CSE (AI &amp; ML) student at AVIT, Chennai."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

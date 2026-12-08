@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="ac-bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090b16" />
+      <stop offset="100%" stop-color="#131029" />
+    </linearGradient>
+    <linearGradient id="ac-accent" x1="120" y1="70" x2="680" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <radialGradient id="ac-glow" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#ac-bg)" />
+  <rect width="800" height="500" fill="url(#ac-glow)" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="160" y1="0" x2="160" y2="500" />
+    <line x1="320" y1="0" x2="320" y2="500" />
+    <line x1="480" y1="0" x2="480" y2="500" />
+    <line x1="640" y1="0" x2="640" y2="500" />
+  </g>
+
+  <!-- App Window Frame -->
+  <rect x="64" y="48" width="672" height="404" rx="18" fill="#0d1020" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1.5" />
+  <!-- Window Header -->
+  <path d="M64 66C64 56.0589 72.0589 48 82 48H718C727.941 48 736 56.0589 736 66V94H64V66Z" fill="#13172e" />
+  <circle cx="92" cy="71" r="5" fill="#475569" />
+  <circle cx="110" cy="71" r="5" fill="#475569" />
+  <circle cx="128" cy="71" r="5" fill="#475569" />
+  <text x="156" y="75" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="13" font-weight="600">ASK CAMPIKO — SMART CAMPUS COPILOT</text>
+
+  <!-- Sidebar -->
+  <rect x="82" y="112" width="166" height="320" rx="12" fill="#11152a" stroke="#94a3b8" stroke-opacity="0.14" />
+  <rect x="98" y="128" width="134" height="32" rx="8" fill="url(#ac-accent)" fill-opacity="0.9" />
+  <text x="114" y="149" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Student Portal</text>
+  <rect x="98" y="170" width="134" height="32" rx="8" fill="#1a1f3c" stroke="#94a3b8" stroke-opacity="0.16" />
+  <text x="114" y="191" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Faculty Portal</text>
+
+  <g fill="#64748b" font-family="ui-monospace, monospace" font-size="11">
+    <text x="104" y="232">MODULES</text>
+    <text x="104" y="262" fill="#e2e8f0">• Attendance</text>
+    <text x="104" y="290" fill="#cbd5e1">• Timetable</text>
+    <text x="104" y="318" fill="#cbd5e1">• Assignments</text>
+    <text x="104" y="346" fill="#cbd5e1">• Leave / On-Duty</text>
+    <text x="104" y="374" fill="#cbd5e1">• Campus Info</text>
+  </g>
+
+  <!-- Main Workspace Cards -->
+  <rect x="268" y="112" width="448" height="92" rx="12" fill="#12162c" stroke="#a855f7" stroke-opacity="0.28" />
+  <text x="288" y="142" fill="#c084fc" font-family="ui-monospace, monospace" font-size="11" font-weight="600">CAMPUS WORKFLOW HUB</text>
+  <text x="288" y="168" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Unified Student &amp; Faculty Operations</text>
+  <text x="288" y="190" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">React 19 · Vite · Modular Campus Utilities</text>
+
+  <!-- Feature Tiles -->
+  <rect x="268" y="220" width="216" height="98" rx="12" fill="#12162c" stroke="#94a3b8" stroke-opacity="0.16" />
+  <rect x="286" y="238" width="32" height="6" rx="3" fill="#a855f7" />
+  <text x="286" y="268" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Attendance &amp; Schedule</text>
+  <text x="286" y="290" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Daily class timetable &amp; tracking</text>
+
+  <rect x="500" y="220" width="216" height="98" rx="12" fill="#12162c" stroke="#94a3b8" stroke-opacity="0.16" />
+  <rect x="518" y="238" width="32" height="6" rx="3" fill="#818cf8" />
+  <text x="518" y="268" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Assignments</text>
+  <text x="518" y="290" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Coursework updates &amp; deadlines</text>
+
+  <rect x="268" y="334" width="216" height="98" rx="12" fill="#12162c" stroke="#94a3b8" stroke-opacity="0.16" />
+  <rect x="286" y="352" width="32" height="6" rx="3" fill="#c084fc" />
+  <text x="286" y="382" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Leave &amp; OD Requests</text>
+  <text x="286" y="404" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Structured student/faculty flow</text>
+
+  <rect x="500" y="334" width="216" height="98" rx="12" fill="#12162c" stroke="#94a3b8" stroke-opacity="0.16" />
+  <rect x="518" y="352" width="32" height="6" rx="3" fill="#6366f1" />
+  <text x="518" y="382" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Campus Directory</text>
+  <text x="518" y="404" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Essential notices &amp; campus info</text>
+</svg>
